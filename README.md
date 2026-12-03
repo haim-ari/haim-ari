@@ -8,7 +8,7 @@
 
 <br>
 
-<sub>Platform Engineer &bull; Open Source &bull; Israel</sub>
+<sub>Co-founder &amp; CTO of DKOD &bull; Israel</sub>
 
 <br>
 <br>
@@ -25,13 +25,15 @@
 
 **[dkod](https://dkod.ai)** — the governed build pipeline for AI-built internal apps.
 
+I am Co-founder and CTO of DKOD. I founded it in 2026 with [Ran Avidan](https://www.linkedin.com/in/ranavidan/), Co-founder and CEO.
+
 Across organizations, employees are vibe-coding internal tools that ship with no git, no auth, and secrets sitting in `.env` files. IT cannot see them, so IT cannot govern them. DKOD finds those apps, scores the risk, and rebuilds the ones that qualify from approved templates, in your own cloud.
 
 Three parts. Find the apps first, then rebuild the ones worth keeping.
 
-&bull;&nbsp; **dkod-signals** — one static Rust binary, pushed by MDM to every macOS, Windows and Linux device. It runs once at low priority, inventories the apps built by Claude Code, Codex, Cursor and other agents, scores each for risk, and writes one metrics-only JSON report. It never uploads, never phones home, and never executes what it finds. *Available today.*<br>
-&bull;&nbsp; **Aggregation and reporting** — rolls the per-device reports into an org-wide picture of AI-app risk. *Coming.*<br>
-&bull;&nbsp; **The governed build pipeline** — rebuilds qualifying apps from hardened templates, with deterministic gates and human approval by risk tier. Anything outside the envelope gets a named blocker instead of a silent skip. *Early access.*
+&bull;&nbsp; **dkod-signals** — one static Rust binary, pushed by MDM to every macOS, Windows and Linux device. It runs once at low priority, inventories the apps built by Claude Code, Codex, Cursor, Copilot and other agents, scores each for risk, and writes one metrics-only JSON report. It never executes what it finds. On an organization account the report goes to your organization over HTTPS; a copy in a bucket in your own cloud account is optional. *Available today.*<br>
+&bull;&nbsp; **The dkod dashboard** — rolls the per-device reports into an org-wide picture of AI-app risk. *Available today.*<br>
+&bull;&nbsp; **The governed build pipeline** — anyone in the organization builds the internal tools they need with AI. DKOD checks every app against the organization's policies and deploys it to the organization's own cloud, with human approval and a full audit trail. *Early access.*
 
 Nothing leaves your infrastructure without consent. Metrics-only by default.
 
@@ -43,7 +45,7 @@ Nothing leaves your infrastructure without consent. Metrics-only by default.
 
 ## Background
 
-15+ years building platforms at scale — AdTech, cloud infrastructure, Kubernetes, CI/CD, and high-throughput data pipelines. Currently at **[Start.io](https://start.io)**.
+15+ years building platforms at scale — AdTech, cloud infrastructure, Kubernetes, CI/CD, and high-throughput data pipelines. Previously AI Engineering & DevOps Lead Architect at Start.io.
 
 Rewrote a production Java platform in Rust in 2.5 days, with AI doing the coding autonomously. What stuck with me afterwards was not the speed. It was realising how much software gets built this way now, by people who are not engineers, with nothing checking it and nobody keeping a list. That is what DKOD is for.
 
